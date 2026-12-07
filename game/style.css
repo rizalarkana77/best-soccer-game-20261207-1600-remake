@@ -1,0 +1,33 @@
+/* Neon Street Cup — page chrome. The game itself is drawn on canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #070a18;
+  color: #e8ecff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+}
+canvas {
+  width: min(1280px, 96vw);
+  height: auto;
+  border: 2px solid #22e6ff;
+  border-radius: 10px;
+  box-shadow: 0 0 32px rgba(34, 230, 255, 0.35);
+  background: #0b1030;
+}
+.note {
+  margin: 0;
+  max-width: 1280px;
+  text-align: center;
+  font-size: 14px;
+  color: #9aa3c7;
+}
